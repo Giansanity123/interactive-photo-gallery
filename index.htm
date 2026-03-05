@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Seafood Interactive Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="addTabFocus()">
+
+    <h1>Seafood Photo Gallery</h1>
+
+    <!-- Big display area -->
+    <div id="display">
+        Hover over or focus on an image below to display it here.
+    </div>
+
+    <!-- Gallery -->
+    <div class="gallery">
+        <figure>
+            <img src="Tuna loin.jpg" alt="Fresh tuna loin cut"
+                 onmouseover="showImage(this)"
+                 onmouseleave="hideImage()"
+                 onfocus="showImage(this)"
+                 onblur="hideImage()">
+        </figure>
+
+        <figure>
+            <img src="Tuna Portion.jpg" alt="Tuna portion slices"
+                 onmouseover="showImage(this)"
+                 onmouseleave="hideImage()"
+                 onfocus="showImage(this)"
+                 onblur="hideImage()">
+        </figure>
+
+        <figure>
+            <img src="Tuna Panga.jpg" alt="Tuna panga cut"
+                 onmouseover="showImage(this)"
+                 onmouseleave="hideImage()"
+                 onfocus="showImage(this)"
+                 onblur="hideImage()">
+        </figure>
+
+        <figure>
+            <img src="Tuna Belly.jpg" alt="Fresh tuna belly"
+                 onmouseover="showImage(this)"
+                 onmouseleave="hideImage()"
+                 onfocus="showImage(this)"
+                 onblur="hideImage()">
+        </figure>
+
+         <figure>
+            <img src="Salmon Fillet.jpg" alt="Salmon fillet"
+                 onmouseover="showImage(this)"
+                 onmouseleave="hideImage()"
+                 onfocus="showImage(this)"
+                 onblur="hideImage()">
+        </figure>
+
+        <figure>
+            <img src="Salmon Slab.jpeg" alt="Large salmon slab"
+                 onmouseover="showImage(this)"
+                 onmouseleave="hideImage()"
+                 onfocus="showImage(this)"
+                 onblur="hideImage()">
+        </figure>
+
+        
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
